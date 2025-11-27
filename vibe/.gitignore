@@ -42,3 +42,6 @@ next-env.d.ts
 
 /src/generated/prisma
 vibe/.inngest/main.db
+
+# clerk configuration (can include secrets)
+/.clerk/
